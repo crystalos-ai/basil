@@ -1,3 +1,0 @@
-[submodule "clients/go"]
-	path = clients/go
-	url = https://github.com/openbasil/basil-go.git
